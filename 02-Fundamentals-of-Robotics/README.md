@@ -24,6 +24,7 @@ By the end of this chapter, you will be able to:
 ## Further Reading / Resources
 *   [Resource 1: Introduction to Robotics (Example University Course)](https://example.com/robotics-fundamentals)
 *   [Resource 2: Denavit-Hartenberg Parameters Explained (Example Tutorial)](https://example.com/dh-parameters)
+*   [Resource 3: Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Bilingual index of original robotics hardware, component, and software resources.
 
 ## Exercises (Optional)
 1.  Draw a simple 2-DoF robotic arm with two revolute joints. Label its links, joints, and define its coordinate frames.
